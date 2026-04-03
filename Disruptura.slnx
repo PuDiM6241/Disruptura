@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Disruptura.AppHost/Disruptura.AppHost.csproj" />
+  <Project Path="Disruptura.ServiceDefaults/Disruptura.ServiceDefaults.csproj" />
+  <Project Path="Disruptura/Disruptura.csproj" />
+</Solution>

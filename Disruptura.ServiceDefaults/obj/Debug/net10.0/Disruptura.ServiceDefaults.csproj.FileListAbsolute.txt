@@ -1,0 +1,13 @@
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\bin\Debug\net10.0\Disruptura.ServiceDefaults.deps.json
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\bin\Debug\net10.0\Disruptura.ServiceDefaults.dll
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\bin\Debug\net10.0\Disruptura.ServiceDefaults.pdb
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.AssemblyInfo.cs
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.sourcelink.json
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.dll
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\refint\Disruptura.ServiceDefaults.dll
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\Disruptura.ServiceDefaults.pdb
+C:\Users\pudim\source\repos\Disruptura\Disruptura.ServiceDefaults\obj\Debug\net10.0\ref\Disruptura.ServiceDefaults.dll
